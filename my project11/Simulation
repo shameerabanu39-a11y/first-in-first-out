@@ -1,0 +1,9 @@
+Compile
+   ↓
+Run testbench
+   ↓
+Generate VCD waveform
+   ↓
+Open waveform in GTKWave
+   ↓
+Verify FIFO operation
